@@ -1,0 +1,209 @@
+version 3
+run General-0-20240926-17:30:47-25432
+attr configname General
+attr datetime 20240926-17:30:47
+attr datetimef 20240926-173047
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network Network
+attr processid 25432
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network Network
+
+par Network.tic0.out[0].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out[0].channel disabled false
+attr mutable ""
+par Network.tic0.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc0.out[0].channel typename "\"ned.DelayChannel\""
+par Network.toc0.out[0].channel disabled false
+attr mutable ""
+par Network.toc0.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0.out[1].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out[1].channel disabled false
+attr mutable ""
+par Network.tic0.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc1.out[0].channel typename "\"ned.DelayChannel\""
+par Network.toc1.out[0].channel disabled false
+attr mutable ""
+par Network.toc1.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0.out[2].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out[2].channel disabled false
+attr mutable ""
+par Network.tic0.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc2.out[0].channel typename "\"ned.DelayChannel\""
+par Network.toc2.out[0].channel disabled false
+attr mutable ""
+par Network.toc2.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0.out[3].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out[3].channel disabled false
+attr mutable ""
+par Network.tic0.out[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc3.out[0].channel typename "\"ned.DelayChannel\""
+par Network.toc3.out[0].channel disabled false
+attr mutable ""
+par Network.toc3.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out[0].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out[0].channel disabled false
+attr mutable ""
+par Network.tic1.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc0.out[1].channel typename "\"ned.DelayChannel\""
+par Network.toc0.out[1].channel disabled false
+attr mutable ""
+par Network.toc0.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out[1].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out[1].channel disabled false
+attr mutable ""
+par Network.tic1.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc1.out[1].channel typename "\"ned.DelayChannel\""
+par Network.toc1.out[1].channel disabled false
+attr mutable ""
+par Network.toc1.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out[2].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out[2].channel disabled false
+attr mutable ""
+par Network.tic1.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc2.out[1].channel typename "\"ned.DelayChannel\""
+par Network.toc2.out[1].channel disabled false
+attr mutable ""
+par Network.toc2.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out[3].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out[3].channel disabled false
+attr mutable ""
+par Network.tic1.out[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc3.out[1].channel typename "\"ned.DelayChannel\""
+par Network.toc3.out[1].channel disabled false
+attr mutable ""
+par Network.toc3.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out[0].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out[0].channel disabled false
+attr mutable ""
+par Network.tic2.out[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc0.out[2].channel typename "\"ned.DelayChannel\""
+par Network.toc0.out[2].channel disabled false
+attr mutable ""
+par Network.toc0.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out[1].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out[1].channel disabled false
+attr mutable ""
+par Network.tic2.out[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc1.out[2].channel typename "\"ned.DelayChannel\""
+par Network.toc1.out[2].channel disabled false
+attr mutable ""
+par Network.toc1.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out[2].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out[2].channel disabled false
+attr mutable ""
+par Network.tic2.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc2.out[2].channel typename "\"ned.DelayChannel\""
+par Network.toc2.out[2].channel disabled false
+attr mutable ""
+par Network.toc2.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out[3].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out[3].channel disabled false
+attr mutable ""
+par Network.tic2.out[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.toc3.out[2].channel typename "\"ned.DelayChannel\""
+par Network.toc3.out[2].channel disabled false
+attr mutable ""
+par Network.toc3.out[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0.out_c[0].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out_c[0].channel disabled false
+attr mutable ""
+par Network.tic0.out_c[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out_c[0].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out_c[0].channel disabled false
+attr mutable ""
+par Network.tic1.out_c[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0.out_c[1].channel typename "\"ned.DelayChannel\""
+par Network.tic0.out_c[1].channel disabled false
+attr mutable ""
+par Network.tic0.out_c[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out_c[0].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out_c[0].channel disabled false
+attr mutable ""
+par Network.tic2.out_c[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic1.out_c[1].channel typename "\"ned.DelayChannel\""
+par Network.tic1.out_c[1].channel disabled false
+attr mutable ""
+par Network.tic1.out_c[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic2.out_c[1].channel typename "\"ned.DelayChannel\""
+par Network.tic2.out_c[1].channel disabled false
+attr mutable ""
+par Network.tic2.out_c[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par Network.tic0 typename "\"Tic9\""
+par Network.tic1 typename "\"Tic9\""
+par Network.tic2 typename "\"Tic9\""
+par Network.toc0 typename "\"Toc9\""
+par Network.toc1 typename "\"Toc9\""
+par Network.toc2 typename "\"Toc9\""
+par Network.toc3 typename "\"Toc9\""
+par Network typename "\"Network\""
+
